@@ -1,1 +1,4 @@
+# enviroment variables
 venv/
+
+*.csv
